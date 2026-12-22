@@ -9,6 +9,9 @@ public class DayNightToggle : MonoBehaviour
     private bool isDay = false;      // 시작은 기본 '밤' 상태로 세팅
     private Light[] streetBulbs;     // 그룹 안에서 '전구(Light)'만 찾아올 배열
 
+    // ⭐️ [신규] 컨트롤 패널이 현재 낮/밤을 표시하기 위해 읽어가는 값
+    public bool IsDay => isDay;
+
     void Start()
     {
         // 시작할 때 LIGHTING 그룹을 뒤져서 '빛(Light)' 역할만 하는 녀석들을 싹 다 찾아냅니다!

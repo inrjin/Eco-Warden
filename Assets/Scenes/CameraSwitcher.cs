@@ -7,6 +7,10 @@ public class CameraSwitcher : MonoBehaviour
     
     private int currentIndex = 0;
 
+    // ⭐️ [신규] 컨트롤 패널이 "1/3" 같은 현재 상태를 표시하기 위해 읽어가는 값
+    public int CurrentIndex => currentIndex;
+    public int CameraCount => (cameras != null) ? cameras.Length : 0;
+
     void Start()
     {
         // 시작할 때 첫 번째 카메라만 켜고, 나머지는 전부 끕니다.
